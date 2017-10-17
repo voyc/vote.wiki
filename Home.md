@@ -4,9 +4,9 @@ Welcome to the vote wiki!
 * Vote hero of the month, crime story of the month
 * register/signin
 * split castballot into
-    1. castballot - send ballot array, return results; called on "Cast Ballot"
-    1. getelection - return election incl candidates, results; called on startup
-    1. countballots - return results; not called
+    * castballot - send ballot array, return results; called on "Cast Ballot"
+    * getelection - return election incl candidates, results; called on startup
+    * countballots - return results; not called
 * css
 * distinguish between "Current Results" and "Final Results"
 * change ballot and sample ballot
